@@ -1,9 +1,26 @@
-This application was written in Unity version 2019.4f18 and C# language was used.
-In the application, visual memory is kept in the foreground, making it easier for the user to remember the choices and the information they have learned.
-The application, which is still under development, consists of 3 different modes.
-Augmented reality, puzzle, quiz.
+# LearnBox — Unity Educational Game Prototype
 
- As early access, only the quiz system is available.
-Can access the early access of this game at the link below:
+An early Unity/C# educational game project exploring visual memory and quiz-based learning. The original concept included quiz, puzzle and augmented-reality modes; the original README identified the quiz as the available early-access mode.
 
-https://noxusgaming.itch.io/learnbox?secret=Rvkrzfmkp7jjkUsVcCpo7tfma38
+## Code and project layout
+
+The Unity project is nested under [LearnBoxScripts](LearnBoxScripts), rather than at the repository root.
+
+- [Quiz scripts](LearnBoxScripts/Assets/bilbakalimScript): questions, quiz flow and level progression.
+- [Scenes](LearnBoxScripts/Assets/Scenes): entry, menus, settings and quiz scenes.
+- [Project version](LearnBoxScripts/ProjectSettings/ProjectVersion.txt): **Unity 2019.4.18f1**.
+
+## Open locally
+
+1. Clone the repository.
+2. Add the **LearnBoxScripts** folder in Unity Hub.
+3. Use Unity **2019.4.18f1**, matching the committed project settings.
+4. Explore the entry and quiz scenes in the Editor.
+
+This is an older independent prototype. Puzzle and AR were part of the concept and are not presented here as completed features. Current build compatibility and public distribution availability have not been verified.
+
+## Original distribution page
+
+[LearnBox on itch.io](https://noxusgaming.itch.io/learnbox)
+
+ 
